@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title-movies desc-movies">
+  <title id="title-movies">Movies</title>
+  <desc id="desc-movies">Unofficial Jellyfin-inspired Movies section card: a white Lucide clapperboard icon centred on a full purple-to-blue Jellyfin gradient.</desc>
+
+  <!--
+    Palette: Jellyfin logo gradient #AA5CC3 -> #00A4DC
+    Every card uses the complete gradient, so this asset is independent of
+    category order and of any categories hidden by the client.
+    Icon: Lucide "clapperboard" (ISC licence) https://lucide.dev/icons/clapperboard
+  -->
+  <defs>
+    <linearGradient id="bg-movies" x1="0%" y1="0%" x2="100%" y2="100%" color-interpolation="sRGB">
+      <stop offset="0%" stop-color="#AA5CC3"/>
+      <stop offset="100%" stop-color="#00A4DC"/>
+    </linearGradient>
+    <radialGradient id="glow-movies" cx="50%" cy="50%" r="60%" color-interpolation="sRGB">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".075"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity=".025"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette-movies" cx="50%" cy="50%" r="78%" color-interpolation="sRGB">
+      <stop offset="56%" stop-color="#0E0824" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0E0824" stop-opacity=".16"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bg-movies)"/>
+  <rect width="1920" height="1080" fill="url(#glow-movies)"/>
+  <rect width="1920" height="1080" fill="url(#vignette-movies)"/>
+
+  <g transform="translate(710 290) scale(20.833333)" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m12.296 3.464 3.02 3.956" /> <path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z" /> <path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /> <path d="m6.18 5.276 3.1 3.899" />
+  </g>
+</svg>

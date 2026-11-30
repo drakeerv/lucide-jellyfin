@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title-shows desc-shows">
+  <title id="title-shows">Shows</title>
+  <desc id="desc-shows">Unofficial Jellyfin-inspired Shows section card: a white Lucide tv icon centred on a full purple-to-blue Jellyfin gradient.</desc>
+
+  <!--
+    Palette: Jellyfin logo gradient #AA5CC3 -> #00A4DC
+    Every card uses the complete gradient, so this asset is independent of
+    category order and of any categories hidden by the client.
+    Icon: Lucide "tv" (ISC licence) https://lucide.dev/icons/tv
+  -->
+  <defs>
+    <linearGradient id="bg-shows" x1="0%" y1="0%" x2="100%" y2="100%" color-interpolation="sRGB">
+      <stop offset="0%" stop-color="#AA5CC3"/>
+      <stop offset="100%" stop-color="#00A4DC"/>
+    </linearGradient>
+    <radialGradient id="glow-shows" cx="50%" cy="50%" r="60%" color-interpolation="sRGB">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".075"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity=".025"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette-shows" cx="50%" cy="50%" r="78%" color-interpolation="sRGB">
+      <stop offset="56%" stop-color="#0E0824" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0E0824" stop-opacity=".16"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bg-shows)"/>
+  <rect width="1920" height="1080" fill="url(#glow-shows)"/>
+  <rect width="1920" height="1080" fill="url(#vignette-shows)"/>
+
+  <g transform="translate(710 290) scale(20.833333)" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m17 2-5 5-5-5" /> <rect width="20" height="15" x="2" y="7" rx="2" />
+  </g>
+</svg>

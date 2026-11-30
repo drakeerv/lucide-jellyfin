@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title-recordings desc-recordings">
+  <title id="title-recordings">Recordings</title>
+  <desc id="desc-recordings">Unofficial Jellyfin-inspired Live TV Recordings section card: a white Lucide monitor-dot icon centred on a full purple-to-blue Jellyfin gradient.</desc>
+
+  <!--
+    Palette: Jellyfin logo gradient #AA5CC3 -> #00A4DC
+    Every card uses the complete gradient, so this asset is independent of
+    category order and of any categories hidden by the client.
+    Icon: Lucide "monitor-dot" (ISC licence) https://lucide.dev/icons/monitor-dot
+  -->
+  <defs>
+    <linearGradient id="bg-recordings" x1="0%" y1="0%" x2="100%" y2="100%" color-interpolation="sRGB">
+      <stop offset="0%" stop-color="#AA5CC3"/>
+      <stop offset="100%" stop-color="#00A4DC"/>
+    </linearGradient>
+    <radialGradient id="glow-recordings" cx="50%" cy="50%" r="60%" color-interpolation="sRGB">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".075"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity=".025"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette-recordings" cx="50%" cy="50%" r="78%" color-interpolation="sRGB">
+      <stop offset="56%" stop-color="#0E0824" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0E0824" stop-opacity=".16"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bg-recordings)"/>
+  <rect width="1920" height="1080" fill="url(#glow-recordings)"/>
+  <rect width="1920" height="1080" fill="url(#vignette-recordings)"/>
+
+  <g transform="translate(710 290) scale(20.833333)" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 17v4" /> <path d="M22 12.307V15a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8.693" /> <path d="M8 21h8" /> <circle cx="19" cy="6" r="3" />
+  </g>
+</svg>

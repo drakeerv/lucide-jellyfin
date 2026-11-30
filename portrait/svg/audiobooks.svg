@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="1920" viewBox="0 0 1350 1920" role="img" aria-labelledby="title-p-audiobooks desc-p-audiobooks">
+  <title id="title-p-audiobooks">Audiobooks</title>
+  <desc id="desc-p-audiobooks">Unofficial Jellyfin-inspired portrait Audiobooks card: a white Lucide headphones icon centred on a full purple-to-blue Jellyfin gradient.</desc>
+
+  <!--
+    Portrait card: 1350 x 1920
+    Palette: Jellyfin logo gradient #AA5CC3 -> #00A4DC
+    Every card contains the complete gradient, so it is independent of
+    category order and of any categories hidden by the client.
+    Icon: Lucide "headphones" (ISC licence) https://lucide.dev/icons/headphones
+  -->
+  <defs>
+    <linearGradient id="bg-p-audiobooks" x1="0%" y1="0%" x2="100%" y2="100%" color-interpolation="sRGB">
+      <stop offset="0%" stop-color="#AA5CC3"/>
+      <stop offset="100%" stop-color="#00A4DC"/>
+    </linearGradient>
+    <radialGradient id="glow-p-audiobooks" cx="50%" cy="50%" r="60%" color-interpolation="sRGB">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".075"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity=".025"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette-p-audiobooks" cx="50%" cy="50%" r="78%" color-interpolation="sRGB">
+      <stop offset="56%" stop-color="#0E0824" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0E0824" stop-opacity=".16"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1350" height="1920" fill="url(#bg-p-audiobooks)"/>
+  <rect width="1350" height="1920" fill="url(#glow-p-audiobooks)"/>
+  <rect width="1350" height="1920" fill="url(#vignette-p-audiobooks)"/>
+
+  <g transform="translate(375 660) scale(25.000000)" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
+  </g>
+</svg>

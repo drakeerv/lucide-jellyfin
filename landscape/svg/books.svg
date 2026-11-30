@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title-books desc-books">
+  <title id="title-books">Books</title>
+  <desc id="desc-books">Unofficial Jellyfin-inspired Books section card: a white Lucide book-open icon centred on a full purple-to-blue Jellyfin gradient.</desc>
+
+  <!--
+    Palette: Jellyfin logo gradient #AA5CC3 -> #00A4DC
+    Every card uses the complete gradient, so this asset is independent of
+    category order and of any categories hidden by the client.
+    Icon: Lucide "book-open" (ISC licence) https://lucide.dev/icons/book-open
+  -->
+  <defs>
+    <linearGradient id="bg-books" x1="0%" y1="0%" x2="100%" y2="100%" color-interpolation="sRGB">
+      <stop offset="0%" stop-color="#AA5CC3"/>
+      <stop offset="100%" stop-color="#00A4DC"/>
+    </linearGradient>
+    <radialGradient id="glow-books" cx="50%" cy="50%" r="60%" color-interpolation="sRGB">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".075"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity=".025"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette-books" cx="50%" cy="50%" r="78%" color-interpolation="sRGB">
+      <stop offset="56%" stop-color="#0E0824" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0E0824" stop-opacity=".16"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bg-books)"/>
+  <rect width="1920" height="1080" fill="url(#glow-books)"/>
+  <rect width="1920" height="1080" fill="url(#vignette-books)"/>
+
+  <g transform="translate(710 290) scale(20.833333)" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />
+  </g>
+</svg>

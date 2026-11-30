@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="1920" viewBox="0 0 1350 1920" role="img" aria-labelledby="title-p-comics desc-p-comics">
+  <title id="title-p-comics">Comics</title>
+  <desc id="desc-p-comics">Unofficial Jellyfin-inspired portrait Comics card: a white Lucide book-image icon centred on a full purple-to-blue Jellyfin gradient.</desc>
+
+  <!--
+    Portrait card: 1350 x 1920
+    Palette: Jellyfin logo gradient #AA5CC3 -> #00A4DC
+    Every card contains the complete gradient, so it is independent of
+    category order and of any categories hidden by the client.
+    Icon: Lucide "book-image" (ISC licence) https://lucide.dev/icons/book-image
+  -->
+  <defs>
+    <linearGradient id="bg-p-comics" x1="0%" y1="0%" x2="100%" y2="100%" color-interpolation="sRGB">
+      <stop offset="0%" stop-color="#AA5CC3"/>
+      <stop offset="100%" stop-color="#00A4DC"/>
+    </linearGradient>
+    <radialGradient id="glow-p-comics" cx="50%" cy="50%" r="60%" color-interpolation="sRGB">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".075"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity=".025"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette-p-comics" cx="50%" cy="50%" r="78%" color-interpolation="sRGB">
+      <stop offset="56%" stop-color="#0E0824" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0E0824" stop-opacity=".16"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1350" height="1920" fill="url(#bg-p-comics)"/>
+  <rect width="1350" height="1920" fill="url(#glow-p-comics)"/>
+  <rect width="1350" height="1920" fill="url(#vignette-p-comics)"/>
+
+  <g transform="translate(375 660) scale(25.000000)" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m20 13.7-2.1-2.1a2 2 0 0 0-2.8 0L9.7 17" /> <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /> <circle cx="10" cy="8" r="2" />
+  </g>
+</svg>
